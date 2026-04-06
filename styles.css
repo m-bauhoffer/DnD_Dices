@@ -1,0 +1,248 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  /* width: 100vw; */
+  background-color: #000;
+}
+input{
+    font-size: 1rem;
+}
+#calculator {
+box-sizing: border-box;
+  position: relative;
+  background-color: rgb(65, 65, 65);
+  padding: 1.5rem;
+  padding-top: 3rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.display__container {
+  position: sticky;
+  width: inherit;
+  top: 1rem;
+  z-index: 1;
+}
+#display {
+    width: 100%;
+    text-align: right;
+    margin: 0;
+    padding: 0;
+    font-size: 2.5rem;
+    line-height: 3rem;
+    background-color: #00000089;
+    z-index: 1;
+    color: white;
+
+}
+#buttons {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.button,
+.button-sm {
+  /* background-color: #007bff; */
+  color: white;
+  border-radius: 5px;
+  background-color: grey;
+}
+.button {
+  position: relative;
+  background-color: #928d8d;
+  width: 20%;
+  height: 4rem;
+  margin: 5px 2.5%;
+  text-align: center;
+  line-height: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.button-attr{
+    width: 100%;
+    height: 80px;
+}
+.button:hover {
+  background-color: #9b9b9c;
+}
+.button-sm {
+  height: 25px;
+  width: auto;
+  display: flex;
+  align-items: center;
+  /* padding: none; */
+  /* padding: .2rem .5rem; */
+}
+
+#custom-roll-container {
+    background-color: black ;
+    padding: 1rem .5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    border-radius: .5rem;
+  }
+  
+  .roll-button {
+    cursor: pointer;
+    background-color: #ccc;
+    border: 1px solid #999;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+    text-align: center;
+  }
+  
+  #attribute-select {
+    margin-right: 10px;
+  }
+
+label{
+    font-size: 1.8rem;
+}
+
+#add-proficiency-bonus{
+    margin: 0;
+    padding: 0;
+    height:2rem;
+}
+  .custom-roll__attr{
+    font-size: 2rem;
+    /* background-color: red;
+    color: red; */
+
+  }
+  .roll-button img{
+    height: 3rem;
+  }
+
+
+.clr-att{
+    background-color: #36689b;
+}
+.attacks .attack{
+    height: 2.5rem;
+    font-size: 1.5rem;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    border-radius: .5rem;
+    margin: .5rem;
+    padding: .5rem;
+}
+.attacks .attack img{
+    height: auto;    
+}
+
+.attack__crit{}
+.modifiers {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.attribute {
+  /* flex: 1; */
+  width: 28%;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.skills {
+  box-sizing: border-box;
+  width: 50%;
+}
+.skills div {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.2rem 0;
+}
+.skills label,
+.skills input {
+  margin: 0;
+  padding: 0;
+  width: 20px;
+}
+input {
+  width: 30px;
+}
+h3 {
+  color: rgb(165, 165, 165);
+}
+
+.clr-fue {
+  background-color: #e12a2adc;
+}
+.clr-des {
+  background-color: rgb(255, 106, 0);
+}
+.clr-con {
+  background-color: #6bcc2fca;
+}
+.clr-int {
+  background-color: rgb(40, 141, 213);
+}
+.clr-sab {
+  background-color: rgba(238, 238, 68, 0.774);
+}
+.clr-car {
+  background-color: #c306b9d0;
+}
+.clr-dice {
+  background-color: #015c64;
+}
+.clr-numbers {
+  background-color: rgb(209, 75, 75);
+}
+.clr-operators {
+  background-color: #195485;
+}
+.clr-equal {
+  background-color: #bfbfbf;
+}
+.clr-equal img {
+  position: absolute;
+  left: 0;
+  height: 100%;
+  width: auto;
+}
+.skill-salvation {
+  display: flex;
+}
+.salvations {
+  box-sizing: border-box;
+  width: 50%;
+}
+.salvation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: solid 1px black;
+}
+.salvation .button-sm {
+  width: 50%;
+  background-color: grey;
+  border: solid 1px black;
+  margin: 0.5rem 0;
+}
+
+.clr-d4 {
+  background-color: red;
+  color: white;
+}
+
+.clr-d6 {
+  background-color: blue;
+  color: white;
+}
+
+.clr-d8 {
+  background-color: green;
+  color: white;
+}
